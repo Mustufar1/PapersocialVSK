@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Code for Dynamics and Stability of a Socio-Economic Conflict Model with Time Delays"
+authors:
+  - family-names: Alliera
+    given-names: Carlos H.
+  - family-names: Rivera
+    given-names: Andrés
+type: software
+license: MIT
